@@ -1,0 +1,5 @@
+# Release hashes cover the serialized fixture bytes on every platform.
+fixtures/**/*.dxf -text whitespace=-blank-at-eol
+fixtures/**/*.step -text whitespace=-blank-at-eol
+fixtures/**/*.jww binary
+fixtures/**/*.jwc binary

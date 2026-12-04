@@ -1,0 +1,8 @@
+{
+  "name": "cad-geometry-test-suite",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/japanese.test.mjs" },
+  "devDependencies": { "ezjww": "0.7.13" }
+}

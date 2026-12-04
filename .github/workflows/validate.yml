@@ -13,3 +13,18 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: python scripts/package_fixtures.py
+      - name: Verify downloadable archives
+        run: |
+          for archive in dist/*.zip; do python -m zipfile -t "$archive"; done
+          cd dist && sha256sum --check SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixture-downloads
+          path: dist/

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the specific release of the fixture suite used in your work."
+title: "CAD Geometry Test Suite"
+type: dataset
+authors:
+  - name: "OnlineCADTools contributors"
+version: "0.2.0"
+date-released: 2026-12-04
+repository-code: "https://github.com/Coreyk888/cad-geometry-test-suite"
+url: "https://github.com/Coreyk888/cad-geometry-test-suite/releases/tag/v0.2.0"
+license: MIT
