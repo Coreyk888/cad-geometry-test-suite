@@ -13,6 +13,8 @@ CAD exchange files for importer tests, CAM teaching and geometry regression. The
 
 [Release and SHA-256 checksums](https://github.com/Coreyk888/cad-geometry-test-suite/releases/tag/v0.2.0) · [Changelog](CHANGELOG.md) · [Cite this dataset](CITATION.cff)
 
+For reproducible citations, use the [Zenodo DOI for the v0.2.0 dataset](https://doi.org/10.5281/zenodo.24833845). The archive includes the same fixture files, expected results, licenses and SHA-256 checksums.
+
 ## Run the checks
 
 ```sh

@@ -6,6 +6,7 @@ authors:
   - name: "OnlineCADTools contributors"
 version: "0.2.0"
 date-released: 2026-12-04
+doi: "10.5281/zenodo.24833845"
 repository-code: "https://github.com/Coreyk888/cad-geometry-test-suite"
 url: "https://github.com/Coreyk888/cad-geometry-test-suite/releases/tag/v0.2.0"
 license: MIT
